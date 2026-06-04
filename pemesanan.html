@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Form Reservasi Wisata</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:20px;
+}
+
+.container{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    color:#007bff;
+    margin-bottom:20px;
+}
+
+h2{
+    margin-top:20px;
+    margin-bottom:10px;
+    color:#333;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+    margin-bottom:5px;
+}
+
+input,
+select{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    margin-bottom:10px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width:auto;
+    margin-right:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#007bff;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:20px;
+}
+
+button:hover{
+    background:#0056b3;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>Form Reservasi Web Wisata Kalian</h1>
+
+<form>
+
+<!-- Hidden -->
+<input type="hidden" name="id_partner" value="WISATA2025">
+
+<h2>Identitas Peserta</h2>
+
+<label>Nama Lengkap</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email" required>
+
+<label>No HP</label>
+<input type="tel" required>
+
+<label>PIN 6 Digit</label>
+<input type="password" pattern="[0-9]{6}" maxlength="6" placeholder="Masukkan 6 digit PIN" required>
+
+<h2>Lokasi Penjemputan</h2>
+
+<label>Provinsi</label>
+<select required>
+    <option value="">-- Pilih Provinsi --</option>
+    <option>DKI Jakarta</option>
+    <option>Jawa Barat</option>
+    <option>Jawa Tengah</option>
+    <option>DI Yogyakarta</option>
+</select>
+
+<label>Kota</label>
+<select required>
+    <option value="">-- Pilih Kota --</option>
+    <option>Jakarta Pusat</option>
+    <option>Bandung</option>
+    <option>Semarang</option>
+    <option>Yogyakarta</option>
+</select>
+
+<label>Meeting Point</label>
+<select required>
+    <option value="">-- Pilih Meeting Point --</option>
+    <option>Bandara</option>
+    <option>Stasiun</option>
+    <option>Terminal</option>
+</select>
+
+<h2>Detail Keberangkatan</h2>
+
+<label>Cari Paket Wisata</label>
+<input type="search" placeholder="Contoh: Borobudur, Labuan Bajo">
+
+<label>Tanggal Keberangkatan</label>
+<input type="date" required>
+
+<label>Jam Kumpul</label>
+<input type="time" required>
+
+<label>Jumlah Peserta (1-20 Orang)</label>
+<input type="number" min="1" max="20" required>
+
+<h2>Preferensi Personal</h2>
+
+<label>Link Media Sosial</label>
+<input type="url" placeholder="https://instagram.com/username">
+
+<label>Warna Seragam Grup</label>
+<input type="color">
+
+<h2>Metode Pembayaran</h2>
+
+<input type="radio" name="bayar" required> Full Payment
+<br><br>
+
+<input type="radio" name="bayar"> DP 50%
+
+<h2>Fasilitas Ekstra</h2>
+
+<input type="checkbox"> Asuransi Perjalanan
+<br><br>
+
+<input type="checkbox"> Penyewaan Kamera
+<br><br>
+
+<input type="checkbox"> Paket Makan Malam Romantis
+
+<h2>Legalitas</h2>
+
+<label>Upload Scan KTP / Paspor</label>
+<input type="file" required>
+
+<button type="submit">Pesan Sekarang</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
